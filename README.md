@@ -1,2 +1,68 @@
-# store-monitor
+# Store Monitor
+
 Python automation to monitor online stores for availability and operational issues.
+
+## Overview
+
+Store Monitor is a starter project for checking whether websites and online stores are up and responding. A store that is down or slow loses sales, so this tool makes it easy to check store availability and response time from the command line. It can monitor any website, and it is developed in the context of [PawzioShop](https://www.pawzioshop.com), my own live online store.
+
+## Current status
+
+Early starter implementation. `main.py` currently checks one or more URLs using plain Python with no external dependencies, reporting HTTP status and response time for each.
+
+## What it does today
+
+- Checks whether a website or store is reachable
+- Reports the HTTP status code for each URL
+- Measures response time in milliseconds
+- Accepts multiple URLs and a configurable timeout from the command line
+
+## How to run
+
+Check the default store:
+
+```bash
+python main.py
+```
+
+Check specific websites:
+
+```bash
+python main.py https://www.pawzioshop.com https://example.com
+```
+
+Set a custom timeout (seconds):
+
+```bash
+python main.py --timeout 5 https://www.pawzioshop.com
+```
+
+Example output:
+
+```text
+OK   https://www.pawzioshop.com - HTTP 200 in 842 ms
+```
+
+## Project structure
+
+```text
+.
+├── main.py    # URL availability and response-time checker (starter implementation)
+└── README.md
+```
+
+## Roadmap
+
+- [ ] Scheduled checks with uptime history
+- [ ] Alerts by email or messaging when a store goes down
+- [ ] Broken-link and key-page checks (home, product, checkout)
+- [ ] Response-time reports and slow-page warnings
+- [ ] Simple status dashboard
+
+## Author
+
+Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder & Automation Specialist.
+
+- Website: [pawzioshop.com](https://www.pawzioshop.com)
+- Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
+- LinkedIn: [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
