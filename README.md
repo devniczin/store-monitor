@@ -66,3 +66,14 @@ Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder 
 - Website: [pawzioshop.com](https://www.pawzioshop.com)
 - Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
 - LinkedIn: [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
+
+
+## Input / Process / Output
+
+- **Input:** One or more URLs to check.
+- **Process:** An HTTP request to each URL, with a configurable timeout.
+- **Output:** `OK` with the HTTP status and response time, or `CHECK` with the error when a URL does not respond as expected.
+
+## Limitations
+
+- Reachability only — it checks that a URL responds, not page content, checkout, or correctness.
