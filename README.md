@@ -1,10 +1,10 @@
 # Store Monitor
 
-Python automation to monitor online stores for availability and operational issues.
+Python CLI prototype that checks provided store URLs on demand and reports HTTP status and response time. No continuous monitoring or alerts yet.
 
 ## Overview
 
-Store Monitor is a starter project for checking whether websites and online stores are up and responding. A store that is down or slow loses sales, so this tool makes it easy to check store availability and response time from the command line. It can monitor any website, and it is developed in the context of [PawzioShop](https://www.pawzioshop.com), my own live online store.
+Store Monitor is a starter project for checking whether websites and online stores are up and responding. A store that is down or slow loses sales, so this tool makes it easy to check store availability and response time from the command line. It checks the URLs you provide when you run it, and it is developed in the context of [PawzioShop](https://www.pawzioshop.com), my own live online store.
 
 ## Current status
 
