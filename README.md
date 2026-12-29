@@ -61,11 +61,13 @@ OK   https://www.pawzioshop.com - HTTP 200 in 842 ms
 
 ## Author
 
-Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder & Automation Specialist.
+Built by [Nicolas Araújo](https://github.com/devniczin) — Web Developer
 
-- Website: [pawzioshop.com](https://www.pawzioshop.com)
+- Website: [nicolas-araujo.pages.dev](https://nicolas-araujo.pages.dev/en)
 - Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
 - LinkedIn: [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
+
+PawzioShop is my own store, not a client.
 
 
 ## Input / Process / Output
